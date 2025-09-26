@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+    <h1>Welcome to Password Generator!</h1>
+    <h2>Generates a random password based on your preferences</h2>
+    <div class = "info">
+      <span>Do you want lowercase characters? </span>
+      <button id = "toggleBtn1" onclick="toggleText(this, 'lower')">Current: Yes</button>
+      <br>
+      <span>Do you want uppercase characters? </span>
+      <button id = "toggleBtn2" onclick="toggleText(this, 'upper')">Current: Yes</button>
+      <br>
+      <span>Do you want numbers? </span>
+      <button id = "toggleBtn3" onclick="toggleText(this, 'number')">Current: Yes</button>
+      <br>
+      <span>Do you want symbol? </span>
+      <button id = "toggleBtn4" onclick="toggleText(this, 'symbol')">Current: Yes</button>
+    </div>
+    <div>
+       <label>
+      Password Length:
+      <input id = "lenInput" type="number" max="12" min =4>  
+       </label>
+       <button onclick="handleGenerate()">Generate Password</button>
+    </div>
+    
+    <div id="result"></div>
+</body>
+</html>
